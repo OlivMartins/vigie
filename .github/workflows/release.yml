@@ -80,7 +80,7 @@ jobs:
             COMMIT=${{ github.sha }}
           provenance: mode=max
           sbom: true
-      - uses: sigstore/cosign-installer@v4.1.2
+      - uses: sigstore/cosign-installer@v4.1.4
       - name: Signer l'image (cosign, sans clé)
         env:
           DIGEST: ${{ steps.build.outputs.digest }}
